@@ -280,7 +280,7 @@ async function startPageExistenceTracking() {
     console.log('⚡ 立即新增第一個頁面存在碳足跡...');
     await addPageFootprint();
 
-    // 每 10 秒產生一個
+    // 每 20 秒產生一個
     setInterval(() => {
         console.log('⏰ 20秒到了，新增頁面存在碳足跡...');
         addPageFootprint();
